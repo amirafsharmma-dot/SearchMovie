@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #141414;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+.movie--section {
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    margin: 1rem auto;
+
+    background: #e50914;
+    color: #fff;
+
+    border: none;
+    border-radius: 6px;
+    padding: 12px 28px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.watchBtn {
+    color: #e50914;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.addBtn:hover {
+    background: #f40612;
+    transform: scale(1.03);
+}
+
+.addBtn:active {
+    transform: scale(0.98);
+}
+
+.movie--cart {
+    background: #181818;
+
+    border-radius: 6px;
+    /* overflow: hidden; */
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+
+    padding: .8rem;
+
+    transition: 0.25s ease;
+}
+
+.movie--cart:hover {
+    transform: translateY(-3px);
+}
+
+.movie--cart img {
+    width: 100%;
+    height: 380px;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 6px 6px 0 0;
+
+    transition: transform 0.3s ease;
+}
+
+.movie--cart:hover img {
+    transform: scale(1.03);
+}
+
+.container {
+    /* display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 0.5rem auto;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin: 1rem 0;
+}
